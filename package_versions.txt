@@ -85,11 +85,11 @@ aiohttp-socks                       0.12.0                                      
 aiohttp-sse                         2.2.0                                                    python                        
 aiohttp-sse-client                  0.2.1                                                    python                        
 aiohttp-sse-client2                 0.3.0                                                    python                        
-aiohue                              4.9.2                                                    python                        
+aiohue                              4.9.3                                                    python                        
 aioimaplib                          2.0.3                                                    python                        
-aioimmich                           0.18.0                                                   python                        
+aioimmich                           0.19.0                                                   python                        
 aioindiallsky                       0.1.8                                                    python                        
-aioipp                              0.21.2                                                   python                        
+aioipp                              0.22.0                                                   python                        
 aioitertools                        0.13.0                                                   python                        
 aiokafka                            0.10.0                                                   python                        
 aiokarakeep                         0.3.0                                                    python                        
@@ -116,7 +116,7 @@ aioopenexchangerates                0.6.8                                       
 aiooui                              0.1.11                                                   python                        
 aiopegelonline                      0.1.1                                                    python                        
 aiopnsense                          1.0.10                                                   python                        
-aioproxmox                          0.1.5                                                    python                        
+aioproxmox                          0.2.1                                                    python                        
 aioptdevices                        2026.11.1                                                python                        
 aiopulse                            0.4.7                                                    python                        
 aiopurpleair                        2025.8.1                                                 python                        
@@ -134,7 +134,7 @@ aioruuvigateway                     0.1.0                                       
 aiosaj                              0.2.2                                                    python                        
 aioseafile                          0.1.3                                                    python                        
 aioserial                           1.3.0                                                    python                        
-aioshelly                           14.7.0                                                   python                        
+aioshelly                           14.8.0                                                   python                        
 aiosignal                           1.4.0                                                    python                        
 aioskybell                          23.12.0                                                  python                        
 aioslimproto                        3.3.0                                                    python                        
@@ -146,7 +146,7 @@ aiospinel                           1.3.0                                       
 aiosqlite                           0.22.1                                                   python                        
 aiosteamist                         1.0.1                                                    python                        
 aiostreammagic                      2.13.2                                                   python                        
-aioswitcher                         6.7.0                                                    python                        
+aioswitcher                         6.8.0                                                    python                        
 aiosyncthing                        0.7.1                                                    python                        
 aiotankerkoenig                     0.5.5                                                    python                        
 aiotedee                            0.3.0                                                    python                        
@@ -212,7 +212,7 @@ anyhow                              1.0.98                                      
 anyio                               4.16.0                                                   python                        
 aom-libs                            3.14.1-r0                                                apk                           
 apischema                           0.19.0                                                   python                        
-apk-tools                           3.0.9-r0                                                 apk                           
+apk-tools                           3.0.11-r0                                                apk                           
 appdirs                             1.4.4                                                    python                        
 apple-weatherkit                    1.1.3                                                    python                        
 apprise                             2.1.0                                                    python                        
@@ -313,7 +313,7 @@ azure-kusto-data                    4.5.1                                       
 azure-kusto-ingest                  4.5.1                                                    python                        
 azure-servicebus                    7.15.0                                                   python                        
 azure-storage-blob                  12.24.0                                                  python                        
-azure-storage-queue                 12.18.1                                                  python                        
+azure-storage-queue                 12.18.2                                                  python                        
 b2sdk                               2.10.4                                                   python                        
 babel                               2.18.0                                                   python                        
 backoff                             2.2.1                                                    python                        
@@ -370,7 +370,7 @@ bluez-deprecated                    5.86-r2                                     
 bluez-libs                          5.86-r2                                                  apk                           
 bond-async                          0.2.1                                                    python                        
 bosch-alarm-mode2                   0.4.11                                                   python                        
-bosch-shc-camera-client             0.7.0                                                    python                        
+bosch-shc-camera-client             0.8.3                                                    python                        
 boschshcpy                          0.6.27                                                   python                        
 boto3                               1.43.117                                                 python                        
 botocore                            1.43.117                                                 python                        
@@ -389,8 +389,8 @@ bthomehub5-devicelist               0.1.1                                       
 btsmarthub-devicelist               0.2.3                                                    python                        
 btsocket                            0.3.0                                                    python                        
 buienradar                          1.0.9                                                    python                        
-busybox                             1.37.0-r31                                               apk                           
-busybox-binsh                       1.37.0-r31                                               apk                           
+busybox                             1.37.0-r32                                               apk                           
+busybox-binsh                       1.37.0-r32                                               apk                           
 busylib                             2.6.1                                                    python                        
 bx-py-utils                         121                                                      python                        
 bytecheck                           0.8.3                                                    rust-crate  (+1 duplicate)    
@@ -566,7 +566,7 @@ dnspython                           2.9.2                                       
 docopt                              0.6.2                                                    python                        
 docstring-parser                    0.18.0                                                   python                        
 dolby_vision                        3.3.2                                                    rust-crate                    
-doorbirdpy                          3.0.13                                                   python                        
+doorbirdpy                          3.0.14                                                   python                        
 dotenvy                             0.15.7                                                   rust-crate  (+1 duplicate)    
 dpkt                                1.9.8                                                    python                        
 dremel3dpy                          2.1.1                                                    python                        
@@ -656,7 +656,7 @@ ffmpeg-libswresample                8.1.4-r0                                    
 ffmpeg-libswscale                   8.1.4-r0                                                 apk                           
 fido2                               2.2.1                                                    python                        
 file-read-backwards                 2.0.0                                                    python                        
-filelock                            4.3.2                                                    python                        
+filelock                            4.3.3                                                    python                        
 filetime                            0.2.29                                                   rust-crate  (+1 duplicate)    
 findutils                           4.10.0-r1                                                apk                           
 fing-agent-api                      1.1.0                                                    python                        
@@ -752,13 +752,13 @@ goalzero                            0.2.2                                       
 goblin                              0.10.7                                                   rust-crate  (+1 duplicate)    
 goodwe                              0.4.10                                                   python                        
 google-air-quality-api              3.0.1                                                    python                        
-google-api-core                     2.44.0                                                   python                        
+google-api-core                     2.46.0                                                   python                        
 google-api-python-client            2.71.0                                                   python                        
-google-auth                         2.63.1                                                   python                        
+google-auth                         2.63.3                                                   python                        
 google-auth-httplib2                0.4.4                                                    python                        
 google-auth-oauthlib                1.5.0                                                    python                        
-google-cloud-core                   2.8.0                                                    python                        
-google-cloud-firestore              2.34.1                                                   python                        
+google-cloud-core                   2.9.0                                                    python                        
+google-cloud-firestore              2.34.2                                                   python                        
 google-cloud-pubsub                 2.39.2                                                   python                        
 google-cloud-speech                 2.40.0                                                   python                        
 google-cloud-texttospeech           2.37.0                                                   python                        
@@ -840,9 +840,9 @@ hmac                                0.13.0                                      
 hole                                0.9.2                                                    python                        
 holidays                            0.109                                                    python                        
 home-assistant-bluetooth            2.0.0                                                    python                        
-home-assistant-frontend             20261125.4                                               python                        
+home-assistant-frontend             20261125.5                                               python                        
 home-assistant-intents              2026.12.1                                                python                        
-homeassistant                       2026.12.0                                                python                        
+homeassistant                       2026.12.1                                                python                        
 homedir                             0.3.6                                                    rust-crate  (+1 duplicate)    
 homekit-audio-proxy                 1.2.1                                                    python                        
 homelink-integration-api            0.1.0                                                    python                        
@@ -870,7 +870,7 @@ httpx-ws                            0.10.0                                      
 httpx2                              2.14.0                                                   python                        
 huawei-lte-api                      1.11.0                                                   python                        
 hueble                              2.4.1                                                    python                        
-humanfriendly                       10.0                                                     python                        
+humanfriendly                       10.1                                                     python                        
 huum                                0.8.4                                                    python                        
 hwdata-pci                          0.408-r0                                                 apk                           
 hwdata-usb                          0.408-r0                                                 apk                           
@@ -900,7 +900,7 @@ idasen                              0.14.0                                      
 idasen-ha                           3.0.2                                                    python                        
 identify                            2.6.20                                                   python                        
 idna                                1.1.0                                                    rust-crate  (+1 duplicate)    
-idna                                3.20                                                     python                        
+idna                                3.21                                                     python                        
 idna_adapter                        1.2.1                                                    rust-crate  (+1 duplicate)    
 idrive-e2-client                    0.1.1                                                    python                        
 ifaddr                              0.2.0                                                    python                        
@@ -926,7 +926,7 @@ inflect                             7.6.0                                       
 inflection                          0.5.1                                                    python                        
 influxdb                            5.3.2                                                    python                        
 influxdb-client                     1.50.0                                                   python                        
-infrared-protocols                  10.8.0                                                   python                        
+infrared-protocols                  10.9.0                                                   python                        
 inject_dll_amd64                    UNKNOWN                                                  binary                        
 inject_dll_x86                      UNKNOWN                                                  binary                        
 inkbird-ble                         1.7.1                                                    python                        
@@ -995,7 +995,7 @@ jsonpath-python                     1.1.6                                       
 jsonpickle                          4.1.4                                                    python                        
 jsonrpc-async                       2.2.0                                                    python                        
 jsonrpc-base                        2.3.0                                                    python                        
-jsonrpc-websocket                   4.1.0                                                    python                        
+jsonrpc-websocket                   4.1.1                                                    python                        
 jsonschema                          4.26.0                                                   python                        
 jsonschema-specifications           2025.9.1                                                 python                        
 justbackoff                         0.6.0                                                    python                        
@@ -1012,7 +1012,7 @@ keyutils-libs                       1.6.3-r4                                    
 kiosker-python-api                  1.2.9                                                    python                        
 kiwiki-client                       0.1.2                                                    python                        
 knocki                              0.4.2                                                    python                        
-knx-frontend                        2026.11.29.210756                                        python                        
+knx-frontend                        2026.12.3.95500                                          python                        
 knx-telegram-store                  0.16.0                                                   python                        
 krakenex                            2.2.2                                                    python                        
 krb5-conf                           1.0-r2                                                   apk                           
@@ -1034,7 +1034,7 @@ letpot                              0.7.0                                       
 lg-rs232-tv                         1.3.2                                                    python                        
 libSvtAv1Enc                        4.1.0-r0                                                 apk                           
 libao                               1.2.2-r3                                                 apk                           
-libapk                              3.0.9-r0                                                 apk                           
+libapk                              3.0.11-r0                                                apk                           
 libass                              0.17.4-r1                                                apk                           
 libasyncns                          0.8-r5                                                   apk                           
 libattr                             2.5.2-r2                                                 apk                           
@@ -1356,9 +1356,9 @@ openssh-client-default              10.3_p1-r2                                  
 openssh-keygen                      10.3_p1-r2                                               apk                           
 openssl                             3.5.10-r0                                                apk                           
 openssl-probe                       0.2.1                                                    rust-crate  (+1 duplicate)    
-opentelemetry-api                   1.45.3                                                   python                        
-opentelemetry-sdk                   1.45.3                                                   python                        
-opentelemetry-semantic-conventions  0.66b3                                                   python                        
+opentelemetry-api                   1.46.1                                                   python                        
+opentelemetry-sdk                   1.46.1                                                   python                        
+opentelemetry-semantic-conventions  0.67b1                                                   python                        
 openwebifpy                         4.3.1                                                    python                        
 openwrt-luci-rpc                    1.1.17                                                   python                        
 openwrt-ubus-rpc                    0.0.3                                                    python                        
@@ -1554,7 +1554,7 @@ pydanfossair                        1.0.0                                       
 pydantic                            2.14.4                                                   python                        
 pydantic-core                       2.50.5                                                   python                        
 pydantic-extra-types                2.11.2                                                   python                        
-pydantic-settings                   2.16.3                                                   python                        
+pydantic-settings                   2.16.4                                                   python                        
 pydantic-xml                        2.22.0                                                   python                        
 pydeako-community                   0.7.1                                                    python                        
 pydeconz                            120                                                      python                        
@@ -1576,7 +1576,7 @@ pyefergy                            22.5.0                                      
 pyegps                              0.2.5                                                    python                        
 pyelectra                           1.2.15                                                   python                        
 pyelftools                          0.33                                                     python                        
-pyemby                              1.10                                                     python                        
+pyemby                              1.11                                                     python                        
 pyemoncms                           0.1.3                                                    python                        
 pyenphase                           6.1.0                                                    python                        
 pyenvertechevt800                   0.2.4                                                    python                        
@@ -1779,12 +1779,12 @@ python-dateutil                     2.9.0.post0                                 
 python-decouple                     3.8                                                      python                        
 python-didl-lite                    1.5.2                                                    python                        
 python-digitalocean                 1.13.2                                                   python                        
-python-discovery                    1.9.9                                                    python                        
+python-discovery                    1.9.10                                                   python                        
 python-dotenv                       1.2.4                                                    python                        
 python-dropbox-api                  0.1.6                                                    python                        
-python-duco-connectivity            0.18.0                                                   python                        
+python-duco-connectivity            0.19.0                                                   python                        
 python-ecobee-api                   0.4.2                                                    python                        
-python-engineio                     4.15.1                                                   python                        
+python-engineio                     4.15.2                                                   python                        
 python-engineio-v3                  3.14.2                                                   python                        
 python-family-hub-local             0.0.2                                                    python                        
 python-fullykiosk                   0.0.17                                                   python                        
@@ -1794,8 +1794,8 @@ python-google-drive-api             0.2.1                                       
 python-google-maps-routing-api      0.0.4                                                    python                        
 python-google-weather-api           0.0.11                                                   python                        
 python-homeassistant-analytics      0.9.0                                                    python                        
-python-homewizard-energy            10.4.0                                                   python                        
-python-hotspring                    5.0.1                                                    python                        
+python-homewizard-energy            10.4.1                                                   python                        
+python-hotspring                    5.0.2                                                    python                        
 python-hpilo                        4.4.3                                                    python                        
 python-http-client                  3.3.7                                                    python                        
 python-izone                        2.1.2                                                    python                        
@@ -1816,7 +1816,7 @@ python-openevse-http                1.8.0                                       
 python-opensky                      1.0.1                                                    python                        
 python-otbr-api                     3.1.0                                                    python                        
 python-overseerr                    0.10.1                                                   python                        
-python-picnic-api2                  2.0.2                                                    python                        
+python-picnic-api2                  2.0.4                                                    python                        
 python-pooldose                     0.9.10                                                   python                        
 python-qube-heatpump                1.19.0                                                   python                        
 python-rabbitair                    0.0.8                                                    python                        
@@ -1826,7 +1826,7 @@ python-slugify                      9.2.0                                       
 python-smarttub                     0.0.47                                                   python                        
 python-sn2                          0.4.0                                                    python                        
 python-snoo                         0.8.3                                                    python                        
-python-socketio                     5.18.1                                                   python                        
+python-socketio                     5.19.0                                                   python                        
 python-socketio-v4                  4.6.1                                                    python                        
 python-socks                        3.2.2                                                    python                        
 python-songpal                      0.16.2                                                   python                        
@@ -1921,13 +1921,13 @@ reflink-copy                        0.1.30                                      
 refoss-ha                           1.2.6                                                    python                        
 regenmaschine                       2024.3.0                                                 python                        
 regex                               1.13.1                                                   rust-crate  (+1 duplicate)    
-regex                               2026.11.30                                               python                        
+regex                               2026.12.6                                                python                        
 regex-automata                      0.4.18                                                   rust-crate  (+1 duplicate)    
 regex-syntax                        0.8.11                                                   rust-crate  (+1 duplicate)    
 renault-api                         0.6.3                                                    python                        
 rend                                0.5.3                                                    rust-crate  (+1 duplicate)    
 renson-endura-delta                 1.7.2                                                    python                        
-reolink-aio                         0.23.2                                                   python                        
+reolink-aio                         0.23.3                                                   python                        
 reqsign                             0.20.7                                                   rust-crate  (+1 duplicate)    
 reqsign-aws-core                    3.2.0                                                    rust-crate  (+1 duplicate)    
 reqsign-aws-v4                      3.3.1                                                    rust-crate  (+1 duplicate)    
@@ -2010,7 +2010,7 @@ seize                               0.5.1                                       
 selenium                            4.54.0                                                   python                        
 selenium-manager                    UNKNOWN                                                  binary                        
 semver                              1.0.27                                                   rust-crate  (+1 duplicate)    
-semver                              3.2.0                                                    python                        
+semver                              3.2.1                                                    python                        
 sendgrid                            6.8.2                                                    python                        
 sense-energy                        0.15.0                                                   python                        
 sensecap-lorawan                    1.0.0                                                    python                        
@@ -2090,7 +2090,7 @@ soco                                0.32.5                                      
 sofar-modbus                        0.32.0                                                   python                        
 solaredge-web                       0.5.1                                                    python                        
 solaredged                          0.5.0                                                    python                        
-solarlog-cli                        0.7.3                                                    python                        
+solarlog-cli                        0.7.4                                                    python                        
 solarman-opendata                   0.0.3                                                    python                        
 solax                               3.2.4                                                    python                        
 solyx-energy-api-client             0.2.0                                                    python                        
@@ -2118,7 +2118,7 @@ srp                                 1.0.22                                      
 srpenergy                           1.3.8                                                    python                        
 srptools                            1.0.1                                                    python                        
 sse-starlette                       3.7.1                                                    python                        
-ssl_client                          1.37.0-r31                                               apk                           
+ssl_client                          1.37.0-r32                                               apk                           
 stable_deref_trait                  1.2.0                                                    rust-crate                    
 stable_deref_trait                  1.2.1                                                    rust-crate  (+1 duplicate)    
 standard-aifc                       3.13.0                                                   python                        
@@ -2258,11 +2258,11 @@ twentemilieu                        3.0.0                                       
 twilio                              6.32.0                                                   python                        
 twitchapi                           4.2.1                                                    python                        
 twitterapi                          2.7.12                                                   python                        
-typeguard                           4.6.1                                                    python                        
+typeguard                           4.7.0                                                    python                        
 typenum                             1.20.1                                                   rust-crate  (+1 duplicate)    
 typer                               0.12.5                                                   python                        
 typer-slim                          0.21.2                                                   python                        
-types-pytz                          2026.6.0.20261122                                        python                        
+types-pytz                          2026.6.0.20261206                                        python                        
 typing-extensions                   4.16.0                                                   python                        
 typing-inspect                      0.9.0                                                    python                        
 typing-inspection                   0.4.5                                                    python                        
@@ -2394,7 +2394,7 @@ uv-warnings                         0.0.100                                     
 uv-workspace                        0.0.100                                                  rust-crate  (+1 duplicate)    
 uv-workspace-commands               0.0.100                                                  rust-crate  (+1 duplicate)    
 uvcclient                           0.12.1                                                   python                        
-uvicorn                             0.55.0                                                   python                        
+uvicorn                             0.56.0                                                   python                        
 v4l-utils-libs                      1.32.0-r1                                                apk                           
 v_frame                             0.3.9                                                    rust-crate                    
 vacuum-map-parser-base              0.1.5                                                    python                        
@@ -2413,7 +2413,7 @@ victron-vrm                         0.1.14                                      
 vidstab                             1.1.1-r0                                                 apk                           
 vilfo-api-client                    0.5.0                                                    python                        
 vincenty                            0.1.4                                                    python                        
-virtualenv                          21.15.14                                                 python                        
+virtualenv                          21.16.0                                                  python                        
 visionpluspython                    1.1.0                                                    python                        
 vizaio                              0.7.1                                                    python                        
 vobject                             0.9.9                                                    python                        
@@ -2435,7 +2435,7 @@ watchdog                            6.0.0                                       
 waterfurnace                        1.10.0                                                   python                        
 watergate-local-api                 2026.3.1                                                 python                        
 wayland-libs-client                 1.25.0-r0                                                apk                           
-wcwidth                             0.9.5                                                    python                        
+wcwidth                             0.9.6                                                    python                        
 weatherflow4py                      1.5.12                                                   python                        
 webcolors                           25.10.0                                                  python                        
 webencodings                        0.6.1                                                    python                        
@@ -2480,8 +2480,8 @@ xmlschema                           4.3.2                                       
 xmltodict                           1.0.4                                                    python                        
 xs1-api-client                      3.0.0                                                    python                        
 xvidcore                            1.3.7-r2                                                 apk                           
-xz                                  5.8.4-r0                                                 apk                           
-xz-libs                             5.8.4-r0                                                 apk                           
+xz                                  5.8.5-r0                                                 apk                           
+xz-libs                             5.8.5-r0                                                 apk                           
 y4m                                 0.8.0                                                    rust-crate                    
 yagrc                               1.1.4                                                    python                        
 yalesmartalarmclient                0.4.3                                                    python                        
