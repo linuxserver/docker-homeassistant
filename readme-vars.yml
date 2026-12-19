@@ -27,6 +27,9 @@ opt_param_ports:
 opt_param_device_map: true
 opt_param_devices:
   - {device_path: "/path/to/device", device_host_path: "/path/to/device", desc: "For passing through USB, serial or gpio devices."}
+opt_param_usage_include_env: true
+opt_param_env_vars:
+  - {env_var: "HA_PORT", env_value: "8123", desc: "Port Home Assistant listens on inside the container, used for the service readiness check. Set this if you changed `server_port` in Home Assistant."}
 # application setup block
 app_setup_block_enabled: true
 app_setup_block: |
@@ -114,6 +117,7 @@ init_diagram: |
   "homeassistant:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "19.12.26:", desc: "Make the readiness check port configurable with `HA_PORT` so container stops work when Home Assistant uses a custom port."}
   - {date: "02.07.26:", desc: "Rebase to alpine 3.24."}
   - {date: "05.03.26:", desc: "Remove pycups as there are no python 3.14 wheels for it."}
   - {date: "02.10.25:", desc: "Rebase to alpine 3.22, rely on baseimage service for usb device permission fixing."}
