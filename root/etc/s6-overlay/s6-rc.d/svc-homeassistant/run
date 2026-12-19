@@ -16,5 +16,5 @@ if [[ -z "${DISABLE_JEMALLOC+x}" ]]; then
 fi
 
 exec \
-    s6-notifyoncheck -d -n 60 -w 5000 -c "nc -z localhost 8123" \
+    s6-notifyoncheck -d -n 60 -w 5000 -c "nc -z localhost ${HA_PORT:-8123}" \
     s6-setuidgid abc python3 -m homeassistant -c /config
