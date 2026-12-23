@@ -1022,7 +1022,7 @@ lab                                 0.11.0                                      
 lacrosse-view                       1.1.2                                                    python                        
 lakeside                            0.13                                                     python                        
 lame-libs                           3.100-r5                                                 apk                           
-langcodes                           3.5.1                                                    python                        
+langcodes                           3.5.2                                                    python                        
 laundrify-aio                       1.2.2                                                    python                        
 lazy_static                         1.5.0                                                    rust-crate  (+1 duplicate)    
 lcms2                               2.19-r0                                                  apk                           
@@ -1605,7 +1605,7 @@ pyfttt                              0.3                                         
 pygatt                              4.0.5                                                    python                        
 pygbl                               1.2.0                                                    python                        
 pygeosphere-warnings                0.2.1                                                    python                        
-pygments                            2.21.0                                                   python                        
+pygments                            2.21.1                                                   python                        
 pygtfs                              0.1.11                                                   python                        
 pygti                               1.1.1                                                    python                        
 pyhaseiq                            0.2.1                                                    python                        
@@ -2062,7 +2062,7 @@ simd_helpers                        0.1.0                                       
 simdutf8                            0.1.5                                                    rust-crate  (+1 duplicate)    
 similar                             2.7.0                                                    rust-crate  (+1 duplicate)    
 similar                             3.2.0                                                    rust-crate  (+1 duplicate)    
-simple-websocket                    1.2.1                                                    python                        
+simple-websocket                    1.2.2                                                    python                        
 simpleeval                          1.0.8                                                    python                        
 simplefin4py                        0.0.18                                                   python                        
 simplehound                         0.3                                                      python                        
