@@ -1,18 +1,18 @@
 #!/usr/bin/with-contenv bash
 # shellcheck shell=bash
 
-PY_LOCAL_PATH=$(find /usr/local/lib -maxdepth 1 -name python* -type d)
-PY_LOCAL_BIN=$(basename "${PY_LOCAL_PATH}")
-if capsh --has-p=cap_net_admin 2>/dev/null && capsh --has-p=cap_net_raw 2>/dev/null; then
-  echo "Adding cap_net_admin and cap_net_raw to python binary for bt access"
-  setcap 'cap_net_bind_service,cap_net_raw,cap_net_admin=+ep' "/usr/local/bin/${PY_LOCAL_BIN}"
-else
-  setcap 'cap_net_bind_service=+ep' "/usr/local/bin/${PY_LOCAL_BIN}"
-fi
+PY_LOCAL_BIN=$(readlink -f $(which python3))
 
 if [[ -z "${DISABLE_JEMALLOC+x}" ]]; then
-  export LD_PRELOAD="/usr/local/lib/libjemalloc.so.2"
+  patchelf --add-needed "/usr/local/lib/libjemalloc.so.2" "${PY_LOCAL_BIN}"
   export MALLOC_CONF="background_thread:true,metadata_thp:auto,dirty_decay_ms:20000,muzzy_decay_ms:20000"
+fi
+
+if capsh --has-p=cap_net_admin 2>/dev/null && capsh --has-p=cap_net_raw 2>/dev/null; then
+  echo "Adding cap_net_admin and cap_net_raw to python binary for bt access"
+  setcap 'cap_net_bind_service,cap_net_raw,cap_net_admin=+ep' "${PY_LOCAL_BIN}"
+else
+  setcap 'cap_net_bind_service=+ep' "/usr/local/bin/${PY_LOCAL_BIN}"
 fi
 
 exec \

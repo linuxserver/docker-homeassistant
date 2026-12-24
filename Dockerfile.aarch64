@@ -77,6 +77,7 @@ RUN \
     nmap \
     openssh-client \
     openssl \
+    patchelf \
     pianobar \
     postgresql-libs \
     pulseaudio-alsa \
