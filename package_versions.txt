@@ -1914,7 +1914,7 @@ rayon                               1.10.0                                      
 rayon                               1.12.0                                                   rust-crate  (+1 duplicate)    
 rayon-core                          1.12.1                                                   rust-crate                    
 rayon-core                          1.13.0                                                   rust-crate  (+1 duplicate)    
-reactivex                           6.1.2                                                    python                        
+reactivex                           6.2.0                                                    python                        
 readline                            8.3.3-r1                                                 apk                           
 recurring-ical-events               3.10.3                                                   python                        
 redgtech-api                        0.1.38                                                   python                        
