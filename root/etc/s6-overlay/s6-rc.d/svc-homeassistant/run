@@ -4,7 +4,12 @@
 PY_LOCAL_BIN=$(readlink -f $(which python3))
 
 if [[ -z "${DISABLE_JEMALLOC+x}" ]]; then
-  patchelf --add-needed "/usr/local/lib/libjemalloc.so.2" "${PY_LOCAL_BIN}"
+  if ! patchelf --print-needed "$PY_LOCAL_BIN" | grep -q "/usr/local/lib/libjemalloc.so.2"; then
+    echo "Adding libjemalloc to python binary" 
+    patchelf --add-needed "/usr/local/lib/libjemalloc.so.2" "${PY_LOCAL_BIN}"
+  else
+    echo "Libjemalloc already added to python binary"
+  fi  
   export MALLOC_CONF="background_thread:true,metadata_thp:auto,dirty_decay_ms:20000,muzzy_decay_ms:20000"
 fi
 
