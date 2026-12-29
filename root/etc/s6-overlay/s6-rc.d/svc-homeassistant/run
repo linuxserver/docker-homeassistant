@@ -12,7 +12,7 @@ if capsh --has-p=cap_net_admin 2>/dev/null && capsh --has-p=cap_net_raw 2>/dev/n
   echo "Adding cap_net_admin and cap_net_raw to python binary for bt access"
   setcap 'cap_net_bind_service,cap_net_raw,cap_net_admin=+ep' "${PY_LOCAL_BIN}"
 else
-  setcap 'cap_net_bind_service=+ep' "/usr/local/bin/${PY_LOCAL_BIN}"
+  setcap 'cap_net_bind_service=+ep' "${PY_LOCAL_BIN}"
 fi
 
 exec \
